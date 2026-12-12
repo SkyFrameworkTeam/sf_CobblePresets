@@ -97,3 +97,10 @@ requiere cambiar el formato:
 ```
 
 Si el archivo está corrupto, se aparta como `sf_cobblepresets.json.broken-<fecha>` y se empieza de cero.
+
+## Links
+
+- Issues and suggestions: https://github.com/SkyFrameworkTeam/SkyFrameworkMods-Issues/issues
+- Discord: TODO(Javi): add the SkyFramework Discord invite.
+- How this mod was made (AI assistance): [AI_DISCLOSURE.md](AI_DISCLOSURE.md)
+- Design notes: [DESIGN.md](DESIGN.md)
