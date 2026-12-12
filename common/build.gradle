@@ -1,0 +1,10 @@
+architectury {
+    common rootProject.enabled_platforms.split(',')
+}
+
+dependencies {
+    // Solo por las anotaciones de Mixin; no usar ninguna clase de Fabric en common.
+    modImplementation "net.fabricmc:fabric-loader:$rootProject.fabric_loader_version"
+    // Artefacto common de Cobblemon (Architectury), el mismo codigo que en los dos loaders.
+    modCompileOnly("com.cobblemon:mod:$rootProject.cobblemon_version") { transitive = false }
+}
