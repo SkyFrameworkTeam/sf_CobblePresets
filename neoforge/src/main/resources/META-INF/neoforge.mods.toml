@@ -1,0 +1,35 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "sf_cobblepresets"
+version = "${version}"
+displayName = "CobblePresets"
+authors = "Javi"
+logoFile = "assets/sf_cobblepresets/icon.png"
+description = '''Move presets for Cobblemon Pokémon: save and apply sets of 4 moves from the summary screen.'''
+
+[[mixins]]
+config = "sf_cobblepresets.mixins.json"
+
+[[dependencies.sf_cobblepresets]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.sf_cobblepresets]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.sf_cobblepresets]]
+modId = "cobblemon"
+type = "required"
+versionRange = "[1.7.3,)"
+ordering = "AFTER"
+side = "CLIENT"

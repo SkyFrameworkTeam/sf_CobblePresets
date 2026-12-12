@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "sf_cobblepresets",
+  "version": "${version}",
+  "name": "CobblePresets",
+  "description": "Move presets for Cobblemon Pokémon: save and apply sets of 4 moves from the summary screen.",
+  "authors": ["Javi"],
+  "license": "MIT",
+  "icon": "assets/sf_cobblepresets/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.javi.cobblepresets.fabric.CobblePresetsFabric"]
+  },
+  "mixins": ["sf_cobblepresets.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "fabric-api": "*",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "cobblemon": ">=1.7.3"
+  }
+}

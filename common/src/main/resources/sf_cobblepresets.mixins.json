@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.javi.cobblepresets.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "SummaryAccessor",
+    "SummaryMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
