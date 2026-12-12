@@ -1,0 +1,15 @@
+{
+  "sf_cobblepresets.button.preset": "Preset %s",
+  "sf_cobblepresets.button.preset.tooltip": "Apply Preset %s:",
+  "sf_cobblepresets.button.preset.tooltip.empty": "Preset %s is empty. Press \"Save\" to store the current moves.",
+  "sf_cobblepresets.button.save": "Save",
+  "sf_cobblepresets.button.save.tooltip": "Store the 4 active moves in Preset %s",
+  "sf_cobblepresets.toast.saved.title": "Preset %s saved",
+  "sf_cobblepresets.toast.applied.title": "Preset %s applied",
+  "sf_cobblepresets.toast.unchanged.title": "Preset %s is already applied",
+  "sf_cobblepresets.toast.unavailable.title": "Preset %s: moves not available",
+  "sf_cobblepresets.toast.empty.title": "Preset %s is empty",
+  "sf_cobblepresets.toast.empty.body": "Press \"Save\" to store the current moves.",
+  "sf_cobblepresets.toast.error.title": "Could not apply the preset",
+  "sf_cobblepresets.toast.error.body": "Check the game log for details."
+}
