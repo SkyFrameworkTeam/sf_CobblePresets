@@ -4,17 +4,25 @@ This file only contains what is recorded in the code and in my project notes. Se
 
 ## Why this mod exists (the problem it solves on my server)
 
-TODO(Javi): explain what was missing on your server and why you wanted it.
+I made this mod to cover saving and applying sets of 4 moves for Cobblemon Pokémon from the summary screen.
 
 ## Key design decisions
+
+I decided everything. Claude only wrote and reviewed the code following my instructions to carry out the whole process. Everything has been reviewed and supervised by me, in every mod I create.
+
+Technical details recorded in the project notes:
 
 - Client-only: move presets on Cobblemon's Summary screen (mixin on the Summary screen + accessors for private Kotlin fields).
 - Applying a preset uses Cobblemon's own packets (`BenchMovePacket`, `RequestMoveSwapPacket`), so the server validates it; party only.
 - Tooltip drawn at z=2000 because Cobblemon draws the Summary widgets at z=1000.
 
+## Problems found while using it
+
+The tooltip was drawn behind Cobblemon's menu; it was fixed by drawing it on top.
+
 ## Permissions
 
-No commands. TODO(Javi): describe any other permission rules (owner checks, claims, config).
+No commands.
 
 ## Naming and versioning
 
